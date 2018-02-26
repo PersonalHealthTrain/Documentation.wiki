@@ -8,6 +8,8 @@ A hospital able to perform intra-arterial therapy (IAT) needs to collect data fr
 
 ### Use case 3
 
+A person has just deployed his/hers Personal Data Locker and needs to start populating the Locker with data about him/her available in different sources such as in the information systems form general practitioners, hospitals, pharmacies, etc.
+
 ### Use case 4
 
 ### Use case 5
