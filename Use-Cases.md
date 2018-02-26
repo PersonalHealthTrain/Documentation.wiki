@@ -1,3 +1,5 @@
+Here we list a number of use case scenarios that are used to elicit requirements for the Personal Health Train architecture.
+
 ### Use case 1
 
 A patient visits his doctor. The doctor needs information from the patient's personal locker to copy to his local information system.
