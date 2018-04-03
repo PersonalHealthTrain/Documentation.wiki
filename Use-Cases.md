@@ -16,7 +16,7 @@ A person has just deployed his/hers Personal Data Locker and needs to start popu
 
 ### Use case 4
 ####  Learning from Distributed Healthcare Data: 
-Bringing the Algorithm to the Data in German University Medical Centers
+####  Bringing the Algorithm to the Data in German University Medical Centers
 
 The German Federal Ministry of Research supports the establishment of "data integration centers" (DICs) at German university hospitals and partner institutions as part of its Medical Informatics Initiative (https://www.bmbf.de/de/medizininformatik-3342.html ). The overarching goal of the DICs is to bridge the gap between healthcare and biomedical research by integrating healthcare data as well as disease specific research data sets in DICs and make these data usable for research and healthcare. The sensitive nature of the healthcare data and the special legal protection this data benefits from under state, federal, and European law, including the EU General Data Protection Rules (EU-GDPR) restricts the use of naive data sharing approaches such as data pooling across sites.
 
