@@ -27,7 +27,7 @@ Example user story:
 - There are three data integration centers (DICs) hosting possibly relevant datasets integrated across a wide range of heterogeneous sources.
 - DICs data is private, the user can not access the data directly.
 - Data schemas are public, can be accessed by the algorithm developer. 
-- The end user designs an algorithm via interacting with schemas, generates relevant metadata and a query to interact with - DICs via a user interface, and ship it.
+- The end user designs an algorithm via interacting with schemas, generates relevant metadata and a query to interact with DICs via a user interface, and ship it.
 - The submitted package is sent to a third party, which will plan the route of the train by negotiating with DICs, and ship it.
 DICs will receive the request, iteratively (re-)train the model and send the trained model back to the third party. The third party will direct the model to the next DIC. 
 When the route is completed, the third party will send the trained model back to the end user. 
