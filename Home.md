@@ -7,6 +7,6 @@ The following is a list of the PHT components and a quick description. For furth
 * Data Station - a component that aggregates metadata from all datasets that are accessible through it and supports interactions with these datasets.
 * Train - 
 * Station Registry - the registry for the metadata of all stations in the system, including the metadata of the datasets available in each Data Station.
-* Dispatcher - the component responsible to dispatch trains to the stations they should interact with.
+
 
 
