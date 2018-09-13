@@ -1,3 +1,5 @@
-Welcome to the Personal Health Train architecture documentation wiki. Here you can find the latest documentation of the architectural components of the PHT. This documentation is the result of the work of the [PHT Architecture group](https://groups.google.com/a/go-fair.org/forum/#!forum/pht-tech-architecture). If you are interested in collaborating in this group, please join at the group's [page](https://groups.google.com/a/go-fair.org/forum/#!forum/pht-tech-architecture)
+Welcome to the Personal Health Train architecture documentation wiki. Here you can find the latest documentation of the architectural components of the PHT. This documentation is the result of the work of the [PHT Architecture group](https://groups.google.com/a/go-fair.org/forum/#!forum/pht-tech-architecture). If you are interested in collaborating in this group, please join at the group's [page](https://groups.google.com/a/go-fair.org/forum/#!forum/pht-tech-architecture).
+
+The architecture elements have been designed based on a number of use cases from the related projects. We try to capture their essence here.
 
 
