@@ -2,4 +2,11 @@ Welcome to the Personal Health Train architecture documentation wiki. Here you c
 
 The architecture elements have been designed based on a number of use cases from the related projects. We try to capture their essence [here](Use-Cases).
 
+### PHT Components:
+The following is a list of the PHT components and a quick description. For further details, please follow the links.
+* Data Station - 
+* Train - 
+* Train Registry - 
+* Router - 
+
 
