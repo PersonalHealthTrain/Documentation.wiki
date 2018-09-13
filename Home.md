@@ -4,9 +4,9 @@ The architecture elements have been designed based on a number of use cases from
 
 ### PHT Components:
 The following is a list of the PHT components and a quick description. For further details, please follow the links.
-* Data Station - 
+* Data Station - a component that aggregates metadata from all datasets that are accessible through it and supports interactions with these datasets.
 * Train - 
-* Train Registry - 
-* Router - 
+* Station Registry - the registry for the metadata of all stations in the system, including the metadata of the datasets available in each Data Station.
+* Dispatcher - the component responsible to dispatch trains to the stations they should interact with.
 
 
