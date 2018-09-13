@@ -4,8 +4,8 @@ The architecture elements have been designed based on a number of use cases from
 
 ### PHT Components:
 The following is a list of the PHT components and a quick description. For further details, please follow the links.
-* Data Station - a component that aggregates metadata from all datasets that are accessible through it and supports interactions with these datasets.
-* Train - 
+* Data Station - the component that aggregates metadata from all datasets that are accessible through it and supports interactions with these datasets.
+* Train - the component that interacts with the data through the Data Station. A Train can be realised using different technological options
 * Station Registry - the registry for the metadata of all stations in the system, including the metadata of the datasets available in each Data Station.
 
 
