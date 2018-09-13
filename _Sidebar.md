@@ -1,2 +1,2 @@
-[Home](https://github.com/PersonalHealthTrain/Documentation/wiki/Personal-Health-Train-Architecture)  
+[Home](https://github.com/PersonalHealthTrain/Documentation/wiki/)  
 [Use cases](https://github.com/PersonalHealthTrain/Documentation/wiki/Use-Cases)
