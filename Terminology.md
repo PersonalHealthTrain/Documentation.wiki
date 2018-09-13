@@ -1,0 +1,1 @@
+This page will detail the terminology used in the PersonalHealthTrain.
