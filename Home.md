@@ -2,7 +2,7 @@ Welcome to the Personal Health Train architecture documentation wiki. Here you c
 
 The architecture elements have been designed based on a number of use cases from the related projects. We try to capture their essence [here](Use-Cases).
 
-![Architecture diagram](https://github.com/PersonalHealthTrain/Documentation/blob/wiki/d21a36d.png)
+[![Architecture diagram](https://github.com/PersonalHealthTrain/Documentation/blob/wiki/d21a36d.png)](https://raw.githubusercontent.com/PersonalHealthTrain/Documentation/wiki/d21a36d.png)
 
 ### PHT Components:
 The following is a list of the PHT components and a quick description. For further details, please follow the links.
